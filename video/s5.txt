@@ -1,0 +1,3 @@
+Verified 8/8
+Public cannot see amount. Wrong code rejected.
+Commitment verified. Code cannot be reused.

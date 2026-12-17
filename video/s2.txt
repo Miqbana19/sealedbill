@@ -1,0 +1,3 @@
+Public view
+Invoice ID + commitment + status only.
+The amount stays hidden.

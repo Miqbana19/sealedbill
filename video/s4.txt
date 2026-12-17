@@ -1,0 +1,3 @@
+Selective disclosure
+Accountant uses a one-time code.
+Sees amount, date, paid status. Nothing else.

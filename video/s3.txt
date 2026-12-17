@@ -1,0 +1,3 @@
+AnomaPay Pay Address
+Real SDK keyring and Pay Address.
+Shielded transfer pending Heliax credentials - demo labelled honestly.

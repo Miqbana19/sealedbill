@@ -1,0 +1,3 @@
+The problem
+Freelancers and UMKM share invoices publicly.
+Everyone sees the amount.
