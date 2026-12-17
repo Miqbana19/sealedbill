@@ -67,7 +67,7 @@ for i in range(6):
 prev, offset = "0:v", 4.4
 for i in range(1, 6):
     out = f"v{i}" if i < 5 else "vout"
-    filt.append(f"[{prev}][{i}:v]xfade=transition=fade:duration=0.6:offset={offset:.1f}[{out}]")
+    filt.append(f"[{prev}][{i}:v]xfade=transition=fadeblack:duration=0.6:offset={offset:.1f}[{out}]")
     prev, offset = out, offset + 4.4
 cmd = ["ffmpeg", "-y", "-v", "error", *inputs,
        "-filter_complex", ";".join(filt), "-map", "[vout]",
