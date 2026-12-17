@@ -3,7 +3,7 @@ Private invoices. Selective disclosure.
 BNB Privacy Hackathon - AnomaPay track
 
 The problem
-Freelancers and UMKM share invoices publicly.
+Freelancers and SMEs share invoices publicly.
 Everyone sees the amount.
 
 Public view
