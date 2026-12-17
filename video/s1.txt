@@ -1,3 +1,4 @@
 The problem
-Freelancers and SMEs share invoices publicly.
-Everyone sees the amount.
+Freelancers and SMEs send invoices.
+Anyone who sees the link sees the price.
+Your income should not be public.

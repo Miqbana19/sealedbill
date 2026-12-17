@@ -1,3 +1,5 @@
-AnomaPay Pay Address
-Real SDK keyring and Pay Address.
-Shielded transfer pending Heliax credentials - demo labelled honestly.
+Private payment address
+The client pays to a private address
+made by the AnomaPay SDK.
+Demo payment is clearly labelled.
+Shielded transfer connects when Heliax credentials arrive.

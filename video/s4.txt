@@ -1,3 +1,5 @@
-Selective disclosure
-Accountant uses a one-time code.
-Sees amount, date, paid status. Nothing else.
+You choose who sees proof
+Your accountant gets a one-time code.
+They see amount, date, paid status.
+Nothing else.
+Selective disclosure, in plain words.

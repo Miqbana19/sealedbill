@@ -1,3 +1,4 @@
 SealedBill
-Private invoices. Selective disclosure.
-BNB Privacy Hackathon - AnomaPay track
+Private invoices.
+You choose who sees the amount.
+BNB Privacy Hackathon · AnomaPay track

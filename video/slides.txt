@@ -1,23 +1,33 @@
 SealedBill
-Private invoices. Selective disclosure.
-BNB Privacy Hackathon - AnomaPay track
+Private invoices.
+You choose who sees the amount.
+BNB Privacy Hackathon · AnomaPay track
 
 The problem
-Freelancers and SMEs share invoices publicly.
-Everyone sees the amount.
+Freelancers and SMEs send invoices.
+Anyone who sees the link sees the price.
+Your income should not be public.
 
-Public view
-Invoice ID + commitment + status only.
+The fix
+The public link shows only the invoice ID,
+its status, and a fingerprint of the invoice.
 The amount stays hidden.
+Fingerprint = a code that proves the invoice, without showing it.
 
-AnomaPay Pay Address
-Real SDK keyring and Pay Address.
-Shielded transfer pending Heliax credentials - demo labelled honestly.
+Private payment address
+The client pays to a private address
+made by the AnomaPay SDK.
+Demo payment is clearly labelled.
+Shielded transfer connects when Heliax credentials arrive.
 
-Selective disclosure
-Accountant uses a one-time code.
-Sees amount, date, paid status. Nothing else.
+You choose who sees proof
+Your accountant gets a one-time code.
+They see amount, date, paid status.
+Nothing else.
+Selective disclosure, in plain words.
 
-Verified 8/8
-Public cannot see amount. Wrong code rejected.
-Commitment verified. Code cannot be reused.
+Tested 8/8
+Public cannot see the amount.
+Wrong code is rejected. Code works once.
+Fingerprint verified.
+sealedbill.vercel.app

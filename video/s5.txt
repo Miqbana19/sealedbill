@@ -1,3 +1,5 @@
-Verified 8/8
-Public cannot see amount. Wrong code rejected.
-Commitment verified. Code cannot be reused.
+Tested 8/8
+Public cannot see the amount.
+Wrong code is rejected. Code works once.
+Fingerprint verified.
+sealedbill.vercel.app

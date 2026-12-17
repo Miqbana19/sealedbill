@@ -1,3 +1,5 @@
-Public view
-Invoice ID + commitment + status only.
+The fix
+The public link shows only the invoice ID,
+its status, and a fingerprint of the invoice.
 The amount stays hidden.
+Fingerprint = a code that proves the invoice, without showing it.
