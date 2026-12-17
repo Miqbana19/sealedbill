@@ -1,10 +1,10 @@
-# TutupBuku — Private Invoices with Selective Disclosure
+# SealedBill — Private Invoices with Selective Disclosure
 
 **BNB Chain Privacy Hackathon · AnomaPay track ("Onchain Privacy Made Easy")**
 
 Freelancers and small businesses in Indonesia get paid in crypto, but every invoice amount and income stream is permanently public on a block explorer. Accountants and tax offices need proof; the whole internet does not.
 
-TutupBuku makes privacy understandable in three steps:
+SealedBill makes privacy understandable in three steps:
 
 1. **Create a private invoice** — service, amount, due date. The app generates a real AnomaPay Pay Address locally with `@anomaorg/anoma-app-sdk` (`createUserKeyring`, `getPayAddressFromKeyring`, `isValidPayAddress`) and a salted SHA-256 commitment. The public view shows only the invoice id, commitment, and status — never the amount.
 2. **Client pays shielded** — demo mode, clearly labeled. The shielded mint/transfer path needs Heliax backend/indexer credentials, which the AnomaPay docs gate; the code is structured to connect it without changing the UX.
@@ -38,7 +38,7 @@ node test-app.mjs   # end-to-end check
 
 ```mermaid
 flowchart LR
-  M[Merchant] -->|create invoice| A[TutupBuku]
+  M[Merchant] -->|create invoice| A[SealedBill]
   A -->|SDK keyring| P[AnomaPay Pay Address]
   A -->|salted SHA-256| C[Commitment]
   K[Client] -->|shielded pay - demo| A

@@ -10,7 +10,7 @@ const json = (res, code, obj) => { res.writeHead(code, {"content-type":"applicat
 export default async function handler(req, res) {
   const url = new URL(req.url, "http://x");
   try {
-    if (url.pathname === "/api/health") return json(res, 200, {ok:true, app:"TutupBuku", mode:"DEMO"});
+    if (url.pathname === "/api/health") return json(res, 200, {ok:true, app:"SealedBill", mode:"DEMO"});
     if (url.pathname === "/api/invoice" && req.method === "POST") {
       let body = ""; for await (const c of req) body += c;
       const {layanan, jumlah, tempo} = JSON.parse(body || "{}");

@@ -10,7 +10,7 @@ const json = (res, code, obj) => { res.writeHead(code, {"content-type":"applicat
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url, "http://x");
   try {
-    if (url.pathname === "/api/health") return json(res, 200, {ok:true, app:"TutupBuku", mode:"DEMO"});
+    if (url.pathname === "/api/health") return json(res, 200, {ok:true, app:"SealedBill", mode:"DEMO"});
     if (url.pathname === "/api/invoice" && req.method === "POST") {
       let body = ""; for await (const c of req) body += c;
       const {layanan, jumlah, tempo} = JSON.parse(body || "{}");
@@ -53,4 +53,4 @@ const server = http.createServer(async (req, res) => {
     res.writeHead(200, {"content-type":"text/html; charset=utf-8"}); res.end(html);
   } catch (e) { json(res, 500, {error:String(e.message || e)}); }
 });
-server.listen(process.env.PORT || 4173, () => console.log("TutupBuku http://localhost:" + (process.env.PORT || 4173)));
+server.listen(process.env.PORT || 4173, () => console.log("SealedBill http://localhost:" + (process.env.PORT || 4173)));

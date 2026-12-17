@@ -1,4 +1,4 @@
-TutupBuku
+SealedBill
 Private invoices. Selective disclosure.
 BNB Privacy Hackathon - AnomaPay track
 

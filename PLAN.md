@@ -18,7 +18,7 @@ Sumber: blog BNB Chain 15 Des 2026; docs.anoma.net (Build a Simple App, Getting 
 ## Kompetitor terlihat di HackQuest archive (hindari tabrakan ide)
 VeilSplit (split bill), ArisanRahasia/KasRahasia (arisan/kas komunitas), Veil Agent Pay/CloakAgent/VeilAllowance (agent budget), Confidential Payroll, ShieldLens (explainer), AnomaEnvelope, Stipend, VeilCard. Ide split/arisan/payroll/agent-allowance SUDAH ramai.
 
-## Ide dipilih: TutupBuku — invoice privat + bukti bayar selektif buat freelancer/UMKM
+## Ide dipilih: SealedBill — invoice privat + bukti bayar selektif buat freelancer/UMKM
 Masalah awam: freelancer Indonesia dibayar klien crypto, tapi invoice + jumlah + penghasilan kebuka publik di explorer; akuntan/pajak butuh bukti, publik tidak.
 Produk (bahasa Indonesia, mobile-first):
 1. Buat invoice: nama layanan, jumlah USDT, jatuh tempo -> link + QR berisi Pay Address AnomaPay asli (SDK generate keyring lokal) + commitment hash invoice (jumlah tidak tampil di link publik).
