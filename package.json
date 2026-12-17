@@ -1,0 +1,16 @@
+{
+  "name": "bnb-privacy-hackathon",
+  "version": "1.0.0",
+  "description": "TutupBuku - private invoices with selective disclosure (AnomaPay demo)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node app/server.mjs",
+    "test": "node test-app.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@anomaorg/anoma-app-sdk": "^2.0.1"
+  }
+}
